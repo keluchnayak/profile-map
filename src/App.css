@@ -1,0 +1,25 @@
+.App {
+  text-align: center;
+}
+body {
+  background-color: #000000 !important;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.map-container {
+  height: 400px;
+  width: 100%;
+}
+
+.admin-panel {
+  margin: 20px;
+}
+
+.profile-list {
+  padding: 10px;
+}

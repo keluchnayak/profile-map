@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Ashutosh Pradhan",
+    "location": "Nepal, Kathmandu",
+    "image": "/assets/pic1.jpg",
+    "contact": "Ashutosh@pradhan.com",
+    "interests": "Coding, Reading, Traveling",
+    "bio": "A passionate developer with 5+ years of experience in web development. Loves to explore new technologies and work on innovative projects.",
+    "skills": "JavaScript, React, Node.js, MongoDB"
+  },
+  {
+    "id": 2,
+    "name": "Riya Singh",
+    "location": "Kanyakumari, Tamil Nadu",
+    "image": "/assets/pic2.jpg",
+    "contact": "riyasingh@example.com",
+    "interests": "Photography, Blogging, Hiking",
+    "bio": "Creative individual with expertise in UI/UX design and content creation. Passionate about photography and design trends.",
+    "skills": "HTML, CSS, JavaScript, Adobe Photoshop"
+  },
+{
+    "id": 4,
+    "name": "Mahesh Kumar",
+    "location": "Ganjam, Odisha",
+    "contact": "Mahesh@kumar.com",
+    "interests": "Cybersecurity, Ethical Hacking",
+    "bio": "Cybersecurity expert focused on ethical hacking.",
+    "skills": "Networking, Security, Python",
+    "image": "/assets/pic4.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Dibyajyoti Kumar",
+    "location": "Delhi, India",
+    "image": "/assets/pic3.jpg",
+    "contact": "Jyoti@Kumar",
+    "interests": "Reading, Writing, Traveling",
+    "bio": "A passionate writer with 5+ years of experience in content writing. Loves to explore new technologies and work on innovative projects.",
+    "skills": "Content Writing, Blogging, SEO" 
+  },
+  {
+    "id": 5,
+    "name": "Meena misra",
+    "location": "Mumbai, India",
+    "image": "/assets/pic5.jpg",
+    "contact": "meena@misra.com",
+    "interests": "Coding, Reading, Traveling",
+    "bio": "A passionate developer with 5+ years of experience in web development. Loves to explore new technologies and work on innovative projects.",
+    "skills": "JavaScript, React, Node.js, MongoDB"
+  },
+  {
+    "id": 6,
+    "name": "Amit Sahoo",
+    "location": "Nagpur, India",
+    "image": "/assets/pic6.jpg",
+    "contact": "Amit@Sahoo.com",
+    "interests": "gym , Reading, Traveling",
+    "bio": "A meditation Lover with 5+ years of experience in web development. Loves to explore new technologies and work on innovative projects.",
+    "skills": "JavaScript, React, Node.js, MongoDB"
+  },
+  {
+    "id":7,
+    "name": "Barsha Nayak",
+    "location": "Kolkata, India",
+    "image": "/assets/pic7.jpg",
+    "contact": "Barsha@example.com",
+    "interests": "Gaming,Editing,Coding",
+    "bio": "A passionate developer with 5+ years of experience in web development. Loves to explore new technologies and work on innovative projects.",
+    "skills": "JavaScript, React, Node.js, MongoDB"
+  },
+  {
+    "id":8,
+    "name": "Abinash Patra",
+    "location": "jammukashmir, India",
+    "image": "/assets/pic8.jpg",
+    "contact": "Abinash@123.com",
+    "interests": "Coding, Reading, Traveling",
+    "bio": "A passionate developer with 5+ years of experience in web development. Loves to explore new technologies and work on innovative projects.",
+    "skills": "JavaScript, React, Node.js, MongoDB"
+  }
+]

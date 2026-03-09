@@ -1,0 +1,38 @@
+.custom-navbar {
+  background-color: #343a40 !important;
+  padding: 10px 0;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff !important;
+}
+
+.nav-links .nav-link {
+  color: #ffffff !important;
+  font-size: 1rem;
+  margin-right: 15px;
+}
+
+.nav-links .nav-link:hover {
+  color: #f8f9fa !important;
+  text-decoration: underline;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-form input {
+  width: 200px;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .search-form input {
+    width: 150px;
+  }
+}
